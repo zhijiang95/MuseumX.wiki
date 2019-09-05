@@ -40,7 +40,6 @@ The team completed 4 interviews with people who can be identified as people who 
   2. Female Phd candidate in the History of art, 32 years old
   3. Female international student ，24 years old
   4. Female registered nurse, 73 
-
 Following questions were prepared for the interviews with visitors:
 1. Do you like to visit museums?
   2. How often do you visit museums?
