@@ -36,10 +36,10 @@ Additionally, it is said that the personal experience of the spectator does not 
 ### 2.3.1 Interview round1
 The first round of interview was held to test the hypothesis and to touch basis of chosen domain. Starting from general idea to improve visitor’s experience in museums the team decided to ask visitors about their motivation to go to museums and their experience overall, moreover team wanted to get feedback from the museum’s staff on what experience they want to provide to visitors, and what is the goal of an exhibition as well. Having this plan team tried to touch domain from two opposite perspectives and hoped to find a gap between the user's experience and final goal of any exhibition. 
 The team completed 4 interviews with people who can be identified as people who  love going to museums and have multiple experience in that, and also 1 interview with the museum expert from UQ Art Museum. The demographics between visitors was as following:
-Female IT student, 31 years old
-Female Phd candidate in the History of art, 32 years old
-Female international student ，24 years old
-Female registered nurse, 73 
+ 1)Female IT student, 31 years old
+ 2)Female Phd candidate in the History of art, 32 years old
+ 3)Female international student ，24 years old
+ 4)Female registered nurse, 73 
 Following questions were prepared for the interviews with visitors:
 Do you like to visit museums?
 How often do you visit museums?
