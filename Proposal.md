@@ -117,4 +117,4 @@ As part of the background research, the team have also run analysis of existing 
 
 1. **Dawn Chorus** - “a museum-based alarm clock app investigating the concept of “museum as utility” (Ticknor, 2017). The Carnegie Museum of Pittsburgh team had a goal to create an app that people would use in their everyday life so it would promote museum’s conservation efforts. For the concept were chosen alarm that will sound as “dawn chorus”. In the app itself users are able to read about each bird, see additional pictures and listens to its song.
 Within a month app downloaded 35 000 of users and it has attracted special interest amongst society (Ticknor, 2017). 5% of users were using it on a daily base. One of the developers compared these statistics with other museum apps from Carnegie Museum and it turned out that people did not use them after visiting a museum, since there was no context and point for that anymore. 
-![1](https://imgur.com/GTiAOd4)
+![Picture 1](https://user-images.githubusercontent.com/54301507/64318607-cb89ec00-cffd-11e9-9177-208b4378921c.png)
