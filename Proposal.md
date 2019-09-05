@@ -94,6 +94,7 @@ Our team observed two space. One is the GOMA , another is an exhibition in the g
 Both field observation and spectator’s behaviours observation are adopted. Because it’s an initial data collection, demographic diversity is considered during observation, which cover the age group from 8 years old to 70 years old.  Also, the data of both group spectators and individual spectator have been collected for further comparison. The same spectators might behave totally different and have different experiences in the same exhibition.
 
 **Insights from field observation**
+
 Consistent caption would be an efficient tool to guide the right path for spectators.
 Spectator pay less attention on the caption,  if the caption only appear randomly. Through our observation,  we found only a few people read the caption in GOMA, while almost every visitors read caption and follow the same path to visit the exhibition of modern art gallery. As a result of this , their visitors is 5times more than GOMA. we think the root cause of this consequence is that the caption in the exhibition is much more coherent and close to each caption. Spectators might not read that but they might use it as a road sign which tell them where they should “drive”.Otherwise, they have no clue to follow the right path to experience the complete story of this exhibition.
 
@@ -101,6 +102,7 @@ Spectators are interested in the personal life of artists.
 There is a video room which provide the documentary of the artist for spectators. Only a limited number of chairs are provided,  but full of spectator stand here for watching this film. They all looks concentrated to that film, because the only voice I hear is from the film. Noone had  a conversation in this dark video room. Also the immersive experience might also contribute to this atmosphere.
 
 **insights from spectator observation**
+
 Group visitors are more inclined to communicate with each other.
 Group visitors prefer to share their idea towards the artworks with their companions. In most cases they spend more time to visit a single artworks, perhaps,because they have to stay in front of the artwork to explain their thoughts. Also body language are commonly used when there is a group discussion. Gestures are quite important not only for them to articulate their thoughts but also to point out which part of the artwork they are mentioning. 
 
