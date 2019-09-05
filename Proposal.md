@@ -37,14 +37,14 @@ Additionally, it is said that the personal experience of the spectator does not 
 The first round of interview was held to test the hypothesis and to touch basis of chosen domain. Starting from general idea to improve visitor’s experience in museums the team decided to ask visitors about their motivation to go to museums and their experience overall, moreover team wanted to get feedback from the museum’s staff on what experience they want to provide to visitors, and what is the goal of an exhibition as well. Having this plan team tried to touch domain from two opposite perspectives and hoped to find a gap between the user's experience and final goal of any exhibition. 
 The team completed 4 interviews with people who can be identified as people who  love going to museums and have multiple experience in that, and also 1 interview with the museum expert from UQ Art Museum. The demographics between visitors was as following:
 1. Female IT student, 31 years old
-2. Female Phd candidate in the History of art, 32 years old
-3. Female international student ，24 years old
-4. Female registered nurse, 73 
+  2. Female Phd candidate in the History of art, 32 years old
+  3. Female international student ，24 years old
+  4. Female registered nurse, 73 
 Following questions were prepared for the interviews with visitors:
 1. Do you like to visit museums?
-2. How often do you visit museums?
-3. What kind of museums is it?
-4. When you are at the museum, what information do you usually look for?
+  2. How often do you visit museums?
+  3. What kind of museums is it?
+  4. When you are at the museum, what information do you usually look for?
 5. What do you like the most while visiting museums?
 6. Tell about the most interesting experience in a museum? What did you like the most?
 7. Tell me about the most boring experience/exhibition you attended? Why was it boring?
