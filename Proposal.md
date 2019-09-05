@@ -108,7 +108,7 @@ Group visitors prefer to share their idea towards the artworks with their compan
 
 Overall, we gain some useful strategy from field observation. In this exhibition, the curator redisplay the objects which existed in the painting. We are not sure what’s the intention of that, but it can be a storytelling method to build an environment of “reality”. The spectators can view the scene that the artists also viewed while painting.
 
-## Insights from existing solutions in the museum
+##2.4 Insights from existing solutions in the museum
 As part of the background research, the team have also run analysis of existing solutions. The team was specifically looking for solutions that are:
 * to some extent have social & mobile aspects, 
 * could enhance visitor’s experience,
@@ -117,3 +117,4 @@ As part of the background research, the team have also run analysis of existing 
 
 1. **Dawn Chorus** - “a museum-based alarm clock app investigating the concept of “museum as utility” (Ticknor, 2017). The Carnegie Museum of Pittsburgh team had a goal to create an app that people would use in their everyday life so it would promote museum’s conservation efforts. For the concept were chosen alarm that will sound as “dawn chorus”. In the app itself users are able to read about each bird, see additional pictures and listens to its song.
 Within a month app downloaded 35 000 of users and it has attracted special interest amongst society (Ticknor, 2017). 5% of users were using it on a daily base. One of the developers compared these statistics with other museum apps from Carnegie Museum and it turned out that people did not use them after visiting a museum, since there was no context and point for that anymore. 
+![alt text](https://imgur.com/z21Q4i8)
