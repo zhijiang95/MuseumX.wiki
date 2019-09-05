@@ -41,15 +41,14 @@ The team completed 4 interviews with people who can be identified as people who 
 3. Female international student ，24 years old
 4. Female registered nurse, 73 
 Following questions were prepared for the interviews with visitors:
-Do you like to visit museums?
-How often do you visit museums?
-What kind of museums is it?
-
-When you are at the museum, what information do you usually look for?
-What do you like the most while visiting museums?
-Tell about the most interesting experience in a museum? What did you like the most?
-Tell me about the most boring experience/exhibition you attended? Why was it boring?
-Is there something you wish to have in museums?
+1. Do you like to visit museums?
+2. How often do you visit museums?
+3. What kind of museums is it?
+4. When you are at the museum, what information do you usually look for?
+5. What do you like the most while visiting museums?
+6. Tell about the most interesting experience in a museum? What did you like the most?
+7. Tell me about the most boring experience/exhibition you attended? Why was it boring?
+8. Is there something you wish to have in museums?
 
 The first three questions were introductory, to help get started and place the conversation in the context of the museums, to help interviewees remember their experience.The next questions were specifically about museums and here participants gave more extended replies. 
 The first insight from the interviews with visitors was about visiting the museum: 3 participants stated they they visit museums during travelling and two added to that that while they are at home they visit museums more rare, only if t is a special exhibition, that allows team to conclude that people go to exhibition only once. All participants visit art museums and some of them love archeological and historical ones. 
@@ -60,8 +59,8 @@ Regarding the most boring experience, majority of the participants could not rem
 2 interviewees also noted that when you go the exhibition the first time - it is never boring, it rather would be boring if go there again, because the content is still the same.
 Regarding wishes, 2 participants stated they would like to have more interaction - like something to touch on or activities that allow you to  experience presented times. Another thing that information should be presented in an interesting way and museums should have more magnets what visitors can take as souvenirs so they will have a piece of that art with them. 
 After running this interviews with visitors the team analysed that b identified 2 types of visitors: 
-People who are in art and objects itself. They are always interested in all details, artists background and story behind; Age group of these participants is 31 and 73, but the first one has done PhD in history so they can have a special interest in art. 
-People who consider museum as more like an activity that you cannot experience in your everyday life. These group also mentioned in their responses aspect of others and possible interaction. The occupation of this group are students and they are considered as younger audience without special interest in art. 
+1. People who are in art and objects itself. They are always interested in all details, artists background and story behind; Age group of these participants is 31 and 73, but the first one has done PhD in history so they can have a special interest in art. 
+2. People who consider museum as more like an activity that you cannot experience in your everyday life. These group also mentioned in their responses aspect of others and possible interaction. The occupation of this group are students and they are considered as younger audience without special interest in art. 
 
 From the interview with the expert the team had a lot of interesting insights, allowing to know the process behind the curtains. The museum expert was asked about one of the most interesting exhibitions that he had run so far, and she talked about exhibition that museum had to repeat because it was very popular. That exhibition was about childhood and daily life people who lived around 40 years ago ith artefacts from that time. It was very successful between families. Some of the fathers were especially interested in that and after they came again with their children to show them how they used to live and what games they played. There was not only objects that you cannot touch, museum showcased real toys from that time allowing visitors to get a real experience. So fathers really loved that they could demonstrate it to their children and interact with it, to have a so-called “shared experience”. This insight showed the importance of providing context for interactions between visitors. Expert highlighted that it is important to provide something that would provoke people’s memories or personal feelings, to ask them impress their own interpretation or to make them see their reflection in the art.
 Answering the main question about what experience they usually try to provide to visitors the expert said the main thing is to tell the story behind with details, people’s motivations and other interesting details that could help them understand.
@@ -73,10 +72,10 @@ Also, she mentioned usage of special devices in museums that allow users have mo
 ### 2.3.2 interview round 2
 The second round of the semi-structured interview was conducted the Queensland Art Gallery during weekend afternoon. The goal of this round of the interview was to get an understanding of visitors' experience in the art museum both individual or in the group, whether they felt a connection to the artworks, and identify further their needs in this context. The team did an interview with 4 participants who have already visited the museum. Two participants had an individual experience in the museum: the men, who is an artist and studied art, around 40 years old, a woman around 60 years old who arrived in Brisbane with the group but preferred to make observations on her own. Two other participants, around 25 years old, visited the museum together. Following questions were prepared for the interviews:
 
-What motivated you to visit the museum;
-Describe your experience of being in this museum;
-Which part of the exhibition did you like the most? Why?
-Tell about your connection to the exhibition/ or specific artworks?
+1. What motivated you to visit the museum;
+2. Describe your experience of being in this museum;
+3. Which part of the exhibition did you like the most? Why?
+4. Tell about your connection to the exhibition/ or specific artworks?
 
 One of the most important themes that have been identified is that people have an interest, better connection, have stronger emotions if they have some background information about the author, his bibliography, and how the artworks were created. Participants said that the most interesting parts of the exhibition were those of Van Gogh, Salvador Dali. It was clear that the information they know about the authors' life, their personalities (even before attending the museum) impact heavily on their perception of the artworks. It was interesting to note that although one participant told that it is the artwork itself he values much and impressed with his discussions about artworks shifted back again to the authors' life and his talent. 
 
@@ -85,8 +84,8 @@ Secondly, it is clear that it is highly important for visitors to have the abili
 Another thing that we found out is that people who are interested in art value much the atmosphere and the setup of the exhibition. The participant pointed out that he visits the museum to be “visually stimulated” and for relaxation. This also correlates with information gathered in the first round of interviews where participants called the museum a “temple of art”. This shows that for some people museums become a space for mental discharge, relaxation or stimulation of their creative mind. This is important to understand in the context of this project, as enhancing the space with interactive technologies should take into consideration the social values of people who are in the same space.
 
 Overall, this round of the interview allowed us to get the following insights:
-Visitors evoke more inclusion in the exhibition having an emotional connection with the author, background information, or personal interest in the topic; 
-Social interaction triggering new interpretations of the piece of art, making people more interested in artworks;
+1. Visitors evoke more inclusion in the exhibition having an emotional connection with the author, background information, or personal interest in the topic; 
+2. Social interaction triggering new interpretations of the piece of art, making people more interested in artworks;
 
 ### 2.3.3 Observations
 Our team observed two space. One is the GOMA , another is an exhibition in the gallery of modern art.  The goal of observation is to gain a basic understanding of spectator’s habits and the inner structure of a museum.
@@ -107,3 +106,11 @@ Group visitors prefer to share their idea towards the artworks with their compan
 Overall, we gain some useful strategy from field observation. In this exhibition, the curator redisplay the objects which existed in the painting. We are not sure what’s the intention of that, but it can be a storytelling method to build an environment of “reality”. The spectators can view the scene that the artists also viewed while painting.
 
 ## Insights from existing solutions in the museum
+As part of the background research, the team have also run analysis of existing solutions. The team was specifically looking for solutions that are:
+* to some extent have social & mobile aspects, 
+* could enhance visitor’s experience,
+* make visitors feel connected to the exhibition, 
+* help visitors to understand the story behind. 
+
+1. Dawn Chorus - “a museum-based alarm clock app investigating the concept of “museum as utility” (Ticknor, 2017). The Carnegie Museum of Pittsburgh team had a goal to create an app that people would use in their everyday life so it would promote museum’s conservation efforts. For the concept were chosen alarm that will sound as “dawn chorus”. In the app itself users are able to read about each bird, see additional pictures and listens to its song.
+Within a month app downloaded 35 000 of users and it has attracted special interest amongst society (Ticknor, 2017). 5% of users were using it on a daily base. One of the developers compared these statistics with other museum apps from Carnegie Museum and it turned out that people did not use them after visiting a museum, since there was no context and point for that anymore. 
