@@ -40,15 +40,16 @@ The team completed 4 interviews with people who can be identified as people who 
   2. Female Phd candidate in the History of art, 32 years old
   3. Female international student ，24 years old
   4. Female registered nurse, 73 
+
 Following questions were prepared for the interviews with visitors:
 1. Do you like to visit museums?
   2. How often do you visit museums?
   3. What kind of museums is it?
   4. When you are at the museum, what information do you usually look for?
-5. What do you like the most while visiting museums?
-6. Tell about the most interesting experience in a museum? What did you like the most?
-7. Tell me about the most boring experience/exhibition you attended? Why was it boring?
-8. Is there something you wish to have in museums?
+  5. What do you like the most while visiting museums?
+  6. Tell about the most interesting experience in a museum? What did you like the most?
+  7. Tell me about the most boring experience/exhibition you attended? Why was it boring?
+  8. Is there something you wish to have in museums?
 
 The first three questions were introductory, to help get started and place the conversation in the context of the museums, to help interviewees remember their experience.The next questions were specifically about museums and here participants gave more extended replies. 
 The first insight from the interviews with visitors was about visiting the museum: 3 participants stated they they visit museums during travelling and two added to that that while they are at home they visit museums more rare, only if t is a special exhibition, that allows team to conclude that people go to exhibition only once. All participants visit art museums and some of them love archeological and historical ones. 
