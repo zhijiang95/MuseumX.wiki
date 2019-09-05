@@ -1,6 +1,6 @@
-#Domain problem space
+# Domain problem space
 
-##Description of the Domain and Problem space
+## Description of the Domain and Problem space
 The domain space we are focusing on is about museum. A wide range of research has demonstrated that the general user’s interests toward museum and cultural environment have been increased(liew,2005). There are two main reasons motivate them to visit a museum, one based on a  search for knowledge and the other based on emotions(Brida, Dalle Nogare & Scuderi, 2015). 
 
 Consequently, achieving these two dimensions of motivation is vital to enhance user experience in the cultural environment. Information technology has been adopted for providing spectators more knowledge of exhibitions. Commonly technology is audio guide which tell visitors the background story and tutorial aids(Deshayes,2004). This medium is quite boring and plain in this digital era. With the prevalence of mobile phones in the society, more and more users and organisers switch their attention on the smartphone with innovative technology such as VR, AR(Li & Liew, 2015). Thus an innovative technology would be considered in our future concept design.
