@@ -24,3 +24,9 @@ Digital links of the pictures;
 Ask participants to have laptops;
 Chocolate/cookies :)
 Consent forms & Participant sheets
+
+Pictures to print based on questionnaire for each participant:
+![1-01](https://user-images.githubusercontent.com/54301507/67539571-e76c5d00-f725-11e9-802f-8e55100c6f09.png)
+![2](https://user-images.githubusercontent.com/54301507/67539627-108ced80-f726-11e9-9f37-dd7b2d2b9bb5.png)
+![a_2](https://user-images.githubusercontent.com/54301507/67539631-1387de00-f726-11e9-9e2c-25cfa145ae0b.png)
+![2-01](https://user-images.githubusercontent.com/54301507/67539667-3c0fd800-f726-11e9-95ba-e129d7055d57.png)
