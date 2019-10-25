@@ -4,11 +4,11 @@ We prepared and conducted co-design workshop to identify meaningful insights tha
 The objectives of our workshop were; to identify ways to design for a personal spectator experience that presented a unique (but shareable) value for visitors of the museum, understand the users perception of being placed inside the digital version of physical art on display and, thirdly, to evaluate the effectiveness of digital version of art present at the museum to enhance the visitors’ experience.
 
 To conduct our workshop we first collected a bit of personal information from our participants ahead of time to prepare the appropriate material. We collected information such as:
-Occupation
-Favourite colour
-Favourite childhood activities
-Hobbies
-Future interests
+⋅⋅* Occupation
+⋅⋅* Favourite colour
+⋅⋅* Favourite childhood activities
+⋅⋅* Hobbies
+⋅⋅* Future interests
 
 We used the personal information provided by participants to find artwork around those details. Initially we intended to first present participants with the artwork prepared based on each individual interest however the solution we propose would not establish a prior connection and so we adjusted the workshop. Our team still prepared the original work based on individual need however we did not give these artworks to respective participants instead, we laid them out on the table and each participant would choose the artwork they have an interest in and so the workshop began. 
 
@@ -42,4 +42,3 @@ This activity was peered with a follow up question of “How does it make you fe
 The feedback to this was positive though it ranged from “amazed”, “interesting” to “strange”. The main insight we took from this was that participants way of seeing themselves in the artwork is represented by their image on the face of an existing character. To add to this interesting finding, one participant voiced that the connection would be more meaningful if there was some information about the character she is connected to in the art that would bring depth to being placed on the character.
 
 An additional not to this, that was not included in our workshop but informed our design, a participant took a photo of herself in the art with her phone and shared it with friends. This does indicate the need to have a feature that saves and/ or shares the connection experience with others not present. 
-
