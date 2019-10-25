@@ -1,10 +1,10 @@
 ### Purpose:
 The design workshop is focused primarily on expanding the proposed concept through co-design activities with users and building an understanding of how the product will effectively behave to promote connection with the piece of art. The workshop purpose would be:
 
-Understand how the digital version of the artwork and ability to explore it digitally (f.e zooming-in/out) changes users’ emotions/attitude towards the art.
-Understand how to build a personalization process: questionnaire/ keywords/ other
-Understand how to integrate a person in the piece of art;
-Understand how users perceive the concept, understand their attitude towards it and which things to improve for a better connection.
+1. Understand how the digital version of the artwork and ability to explore it digitally (f.e zooming-in/out) changes users’ emotions/attitude towards the art.
+2. Understand how to build a personalization process: questionnaire/ keywords/ other
+3. Understand how to integrate a person in the piece of art;
+4. Understand how users perceive the concept, understand their attitude towards it and which things to improve for a better connection.
 
 Preparation:
 Ask participants to fill-in questionnaire answering following questions:
