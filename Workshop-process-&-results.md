@@ -4,11 +4,11 @@ We prepared and conducted co-design workshop to identify meaningful insights tha
 The objectives of our workshop were; to identify ways to design for a personal spectator experience that presented a unique (but shareable) value for visitors of the museum, understand the users perception of being placed inside the digital version of physical art on display and, thirdly, to evaluate the effectiveness of digital version of art present at the museum to enhance the visitors’ experience.
 
 To conduct our workshop we first collected a bit of personal information from our participants ahead of time to prepare the appropriate material. We collected information such as:
-⋅⋅* Occupation
-⋅⋅* Favourite colour
-⋅⋅* Favourite childhood activities
-⋅⋅* Hobbies
-⋅⋅* Future interests
+* Occupation
+* Favourite colour
+* Favourite childhood activities
+* Hobbies
+* Future interests
 
 We used the personal information provided by participants to find artwork around those details. Initially we intended to first present participants with the artwork prepared based on each individual interest however the solution we propose would not establish a prior connection and so we adjusted the workshop. Our team still prepared the original work based on individual need however we did not give these artworks to respective participants instead, we laid them out on the table and each participant would choose the artwork they have an interest in and so the workshop began. 
 
