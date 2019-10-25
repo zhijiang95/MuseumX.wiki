@@ -29,7 +29,13 @@ Consent forms & Participant sheets
 | Time        | Activities          | 
 | ------------- |:-------------:|
 | 5 mins     | Icebreaker activity:Gather your group in a circle and hand each participant a piece of paper. Ask each participant to write a funny fact about themselves on the piece of paper. After they finish writing, tell participants to crumple up their papers and start throwing their ‘snowballs’. For a whole minute, everyone can continue to throw ‘snowballs’, but when the time is up, everyone should end up with a ‘snowball’. After one minute, everyone recreates the (now surely misshapen) circle, reads the funny facts aloud, and tries to guess who each snowball belongs to.| 
-| col 2 is      | centered      | 
+| 6 mins    | Provide a physical pictures of the artworks and ask each participant choose. Individual activity:
+1. List 3 things that tells why you chosen this picture;
+2. (3 min) Look at the picture and list 3 things you found interesting in it;
+3. (2 min) Explore more and list 3 questions you wish to know about artwork/aspects of the artwork;|
+| 6 mins    | Explain the concept for participants     | 
+| 3 mins    | Explain the concept for participants     | 
+| 3 mins    | Explain the concept for participants     |  
 | zebra stripes | are neat      | 
 
 Pictures to print based on questionnaire for each participant:
