@@ -28,9 +28,7 @@ Consent forms & Participant sheets
 #### Timeline
 | Time        | Activities          | 
 | ------------- |:-------------:|
-| 5 mins     | Icebreaker activity:
-Gather your group in a circle and hand each participant a piece of paper. Ask each participant to write a funny fact about themselves on the piece of paper. After they finish writing, tell participants to crumple up their papers and start throwing their ‘snowballs’. For a whole minute, everyone can continue to throw ‘snowballs’, but when the time is up, everyone should end up with a ‘snowball’. After one minute, everyone recreates the (now surely misshapen) circle, reads the funny facts aloud, and tries to guess who each snowball belongs to.
- | 
+| 5 mins     | Icebreaker activity:Gather your group in a circle and hand each participant a piece of paper. Ask each participant to write a funny fact about themselves on the piece of paper. After they finish writing, tell participants to crumple up their papers and start throwing their ‘snowballs’. For a whole minute, everyone can continue to throw ‘snowballs’, but when the time is up, everyone should end up with a ‘snowball’. After one minute, everyone recreates the (now surely misshapen) circle, reads the funny facts aloud, and tries to guess who each snowball belongs to.| 
 | col 2 is      | centered      | 
 | zebra stripes | are neat      | 
 
