@@ -28,17 +28,9 @@ Consent forms & Participant sheets
 <img width="600" alt="Screen Shot 2019-10-25 at 1 11 21 pm" src="https://user-images.githubusercontent.com/54301507/67540512-f7d20700-f728-11e9-94da-4d972c786d65.png">
 
 #### Timeline
-| Time        | Activities          | 
-| ------------- |:-------------:|
-| 5 mins     | Icebreaker activity:Gather your group in a circle and hand each participant a piece of paper. Ask each participant to write a funny fact about themselves on the piece of paper. After they finish writing, tell participants to crumple up their papers and start throwing their ‘snowballs’. For a whole minute, everyone can continue to throw ‘snowballs’, but when the time is up, everyone should end up with a ‘snowball’. After one minute, everyone recreates the (now surely misshapen) circle, reads the funny facts aloud, and tries to guess who each snowball belongs to.| 
-| 6 mins    | Provide a physical pictures of the artworks and ask each participant choose. Individual activity:
-List 3 things that tells why you chosen this picture;
-(3 min) Look at the picture and list 3 things you found interesting in it;
-(2 min) Explore more and list 3 questions you wish to know about artwork/aspects of the artwork;|
-| 6 mins    | Explain the concept for participants     | 
-| 3 mins    | Explain the concept for participants     | 
-| 3 mins    | Explain the concept for participants     |  
-| zebra stripes | are neat      | 
+<img width="599" alt="Screen Shot 2019-10-25 at 1 15 20 pm" src="https://user-images.githubusercontent.com/54301507/67540685-9d857600-f729-11e9-94ad-f6e436f21ff1.png">
+<img width="596" alt="Screen Shot 2019-10-25 at 1 15 35 pm" src="https://user-images.githubusercontent.com/54301507/67540686-9d857600-f729-11e9-8d58-c116c5352847.png">
+
 
 Pictures to print based on questionnaire for each participant:
 ![1-01](https://user-images.githubusercontent.com/54301507/67539571-e76c5d00-f725-11e9-802f-8e55100c6f09.png)
