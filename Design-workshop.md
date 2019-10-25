@@ -25,6 +25,13 @@ Ask participants to have laptops;
 Chocolate/cookies :)
 Consent forms & Participant sheets
 
+#### Timeline
+| Tables        | Are           | 
+| ------------- |:-------------:|
+| col 3 is      | right-aligned | 
+| col 2 is      | centered      | 
+| zebra stripes | are neat      | 
+
 Pictures to print based on questionnaire for each participant:
 ![1-01](https://user-images.githubusercontent.com/54301507/67539571-e76c5d00-f725-11e9-802f-8e55100c6f09.png)
 ![2](https://user-images.githubusercontent.com/54301507/67539627-108ced80-f726-11e9-9f37-dd7b2d2b9bb5.png)
