@@ -25,6 +25,8 @@ Ask participants to have laptops;
 Chocolate/cookies :)
 Consent forms & Participant sheets
 
+<img width="600" alt="Screen Shot 2019-10-25 at 1 11 21 pm" src="https://user-images.githubusercontent.com/54301507/67540512-f7d20700-f728-11e9-94da-4d972c786d65.png">
+
 #### Timeline
 | Time        | Activities          | 
 | ------------- |:-------------:|
