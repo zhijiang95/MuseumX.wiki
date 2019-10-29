@@ -1,4 +1,4 @@
-* downloand and open SOMO project 3 in Visual Studio Code (the blue one)
+* downloand and open [file](https://github.com/deco3500-2019/MuseumX) in Visual Studio Code (the blue one)
 * open index.html to see keywords listed at the top of the page
 * add photo to the images folder in SOMO project 3
 * save photo name as keyword (ending file name with .png) corresponding to keyword chosen by participant
